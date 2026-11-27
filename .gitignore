@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Build output
+target/
+bin/
+out/
